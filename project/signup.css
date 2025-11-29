@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.outer{
+    display: flex;
+    height: 100vh;
+}
+
+.left{
+
+    flex-basis: 55%;
+ 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+h1{
+    color: wheat;
+    text-decoration: #D96C99;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    
+}
+h2{
+    color: antiquewhite;
+    letter-spacing: 0.5px;
+}
+.right
+{
+    background-color: #D96C99;
+    color:black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-basis: 45%;
+   border-bottom-left-radius: 20px;
+   border-top-left-radius: 20px;
+   
+}
+
+.right>.inner{
+    height: 300px;
+    width: 400px;
+    display: flex;
+  align-items: center;
+    justify-content: center;
+    background-color:#F2A7C6;
+    flex-direction: column;
+    border-radius: 20px;
+    margin-top: 20px;
+    padding: 50px;
+}
+
+label{
+    width: 100%;
+    text-transform: uppercase;
+        margin-top: 20px;
+        
+}
+input{
+
+    width: 100%;
+    border-radius: 10px;
+   padding: 5px;
+   border: none;
+   margin-top: 4px;
+   margin-bottom: 10px;
+}
+.one{
+    
+    display: flex;
+    gap: 20px;
+    justify-content: space-between; 
+    margin-top: 20px;
+    width: 410px;
+
+}
+button{
+    border: none;
+    margin-top: 10px;
+    border-radius: 7px;
+    background-color: rgb(212, 64, 89);
+    width: 100%;
+    padding: 7px;
+}
+
+button:hover{
+    background-color: crimson;
+}
+
+a{
+    text-decoration: none;
+}

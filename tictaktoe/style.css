@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.outer
+{
+    background-color: black;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inner
+{
+    color: wheat;
+    height: 400px;
+    width: 450px;
+    background-color: chocolate;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: 10px;
+    gap: 10px;
+    
+}
+
+button{
+    border: 3px solid black;
+    outline: none;
+    color: black;
+    border-radius: 8px;
+    margin: 0;
+    height: 100px;
+    width: 100px;
+    background-color: antiquewhite; 
+    font-size: 40px;
+}

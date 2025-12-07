@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        .card{
+            height: 100px;
+            width: 100px;
+            background-color: blue;  
+        }  
+
+        button{
+            /* margin: 10px; */
+        }
+        
+        .box35{
+            border-radius: 50%;
+            height: 200px;
+            width: 200px;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: black;
+        }
+        .output111
+        {
+            border: 2px solid dodgerblue;
+            height: 100px;
+            width: 100px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>event</h1>
+    <button onclick="dis()">welcome</button>
+    <button onclick="display()">display</button>
+    <button onclick="hide()" class="bt1">hide</button>
+    <button onclick="show()" class="bt2">show</button>
+    <h2>hello everyone,welcome to event session</h2>
+    <div class="card" onmouseover="changecolor()" onmouseout="change2()">
+
+    </div>
+    <h3>0</h3>
+    <button onclick="inc()">increase</button>
+    <button onclick="dec()">decrease</button>
+    <button onclick="reset()">reset</button>
+    <div>
+    <button onclick="red()">red</button>
+    <button onclick="blue()">blue</button>
+    <button onclick="green()">green</button>
+    <button onclick="yellow()">yellow</button>
+    <button ondblclick="orange()">orange</button>
+    </div>
+    <button class="bt22">click me</button>
+    <button class="a2">clickkk mee</button>
+    <div class="box35">
+        <h2 id="cc">0</h2>
+    </div>
+    <button class="zx">hii</button>
+    <input type="text" class="in">
+    <div class="output111"></div>
+    
+    <script src="./event.js"></script>
+</body>
+</html>

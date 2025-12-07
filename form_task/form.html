@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+
+        }
+        .outer{
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: aqua;
+        }
+        .inner{
+            height: 400px;
+            width: 400px;
+            background-color: rgb(131, 127, 255);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+
+        }
+        .label{
+            display: block;
+        }
+        .corner{
+            display: flex;
+            align-items: end;
+            justify-content: end;
+
+            
+
+        }
+    </style>
+</head>
+<body>
+    <div class="outer">
+        <select name="" id="corner">
+            <option value="red">RED</option>
+            <option value="yellow">YELLOW</option>
+            <option value="green">GREEN</option>
+        </select>
+        <div class="inner">
+            <form action="">
+                <label for="" >Enter name</label><input type="text" name="" id="sname"><br><br>
+                <label for="">Password</label><input type="pas  sword" id="spass"><br><br>
+                <button>Submit</button>
+            </form>
+        </div>
+    </div>
+    
+    
+    <script src="./form.js"></script>
+</body>
+</html>
+
+<!-- Target form and add event 
+ Stop refresh
+ eventobject.preventDefault()
+ Target the input and take the data -->

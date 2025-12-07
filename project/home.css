@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.one{
+    background-color: darkorchid;
+    color: black;
+    height: 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    padding: 20px;
+}
+h1{
+    font-size: xx-large;
+    text-transform: capitalize;
+    font-style: italic;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.left>input{
+    padding: 8px;
+    border-radius: 7px;
+    font-size: 17px;
+    letter-spacing: 1.4px;font-weight: bold;
+    border: none;
+    font-style: italic;
+
+}
+
+.left > #in:focus{
+    border: solid red 2px;
+   
+}
+
+.onne{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-right: 20px;
+}
+
+button{
+    padding: 10px;
+    border-radius: 5px;
+    background-color:greenyellow;
+    color: antiquewhite;
+    cursor: pointer;  
+    color: black;  
+}
+
+button:hover{
+    background-color: rgb(16, 198, 16);
+}
+
+main{
+    min-height:700px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin: 10px;
+    background-color:hotpink;
+
+}
+
+.card{
+    border-radius: 10px;
+    height: 250px;
+    width: 350px;
+    background-color:pink;
+    margin: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;gap: 10px;
+    transition: all 0.3s ease-in-out 0.3s ;
+}
+
+main>.card:hover{
+   transform: scale(1.1);
+   border:2px red;
+}
+
+img{
+    height: 150px;
+    width: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: top left;
+}
+
+
+
+
+
+
+

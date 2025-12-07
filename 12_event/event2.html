@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>from event</title>
+    <style>
+        .outer{
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+            background-color: aqua;
+            height: 100vh;
+            position: relative;
+        }
+        .inner{
+            width: 400px;
+            background-color: antiquewhite;
+            padding: 20px 20px;
+            border: 2px 2px 2px black;
+            border-radius: 10px;
+            letter-spacing: 1px;
+            text-decoration: solid;
+            text-transform: uppercase;
+            display: flex;
+            margin-top: 20px;
+        }
+
+        label{
+            display: block;
+            margin-top: 10px;
+        }
+        button{
+            display: block;
+            background-color: chartreuse;
+            width: 100px;
+            margin-top: 10px;
+        }
+        select{
+            /* position: absolute; */
+        }
+
+        form>button:hover{
+            background-color: crimson;
+        }
+    </style>
+</head>
+<body>
+    
+    
+<div class="outer">
+    <select name="" id="">
+        <option value="red">red</option>
+        <option value="blue">blue</option>
+        <option value="green">green</option>
+    </select>
+    <div class="inner">
+        <form action="">
+            <label for="">enter name</label>
+            <input type="text" id="one">
+            <label for="">enter password</label>
+            <input type="password"  id="two">
+            <button>submit</button>
+        </form>
+    </div>
+    
+</div>
+
+    <script src="./event2.js"></script>
+</body>
+</html>

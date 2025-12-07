@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>search_project</title>
+</head>
+<style>
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    nav{
+        height: 80px;
+        background-color: #212121;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    input{
+
+        width: 500px;
+        padding: 10px;
+        border-radius: 10px;
+        border: none;
+        letter-spacing: 1.5px;
+        font-weight: bold;
+        font-size: 17px;
+        outline: none;
+    }
+    input:focus{
+        border: 2px solid purple;
+    }
+    main{
+        min-height: calc(100vh-80px);
+    background-color: antiquewhite;
+    padding-left: 40px;
+    padding-top: 40px;
+    padding-right: 40px;
+    }
+
+    li{
+        list-style: none;
+        font-size: 20px;
+        letter-spacing: 2px;
+        margin-bottom: 10px;
+        font-weight: bold;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        border-radius: 6px;
+        padding: 10px;
+        cursor: pointer;
+        transition: all 0.1s ease-in-out 0.1s;
+
+    }
+
+
+main>li:nth-child(2n)
+{
+    background-color: grey;
+    color: white;
+
+}
+
+main>li:nth-child(2n+1)
+{
+    background-color: black;
+    color: white;
+
+}
+ main> li:hover{
+        background-color: darkgreen;
+        transform: scale(1.03);
+        box-shadow: 1px 3px 3px  rgb(0,0,0,0.5);
+    }
+</style>
+<body>
+    <nav>
+        <input type="text">
+    </nav>
+    <main>
+
+    </main>
+    <script src="./script.js"></script>
+</body>
+</html>
